@@ -1,0 +1,6 @@
+{
+  "name": "GearMaster Professional ISO Analyzer",
+  "description": "Enterprise-grade gear transmission analysis engine supporting ISO 6336 and ISO 10300 standards with high-fidelity 3D visualization.",
+  "requestFramePermissions": [],
+  "version": "2.4.0"
+}
